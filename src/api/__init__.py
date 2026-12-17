@@ -1,0 +1,1 @@
+"""Eurostat data API package."""
